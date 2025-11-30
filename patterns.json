@@ -1,0 +1,29 @@
+{
+  "pattern_1": {
+    "value": {
+      "timestamp": "2025-10-25T05:01:01.264842",
+      "input": "jarvisi",
+      "response": "Processing your request... (Message #12 in our eternal conversation)"
+    },
+    "timestamp": "2025-10-25T05:01:01.264842",
+    "access_count": 0
+  },
+  "pattern_2": {
+    "value": {
+      "timestamp": "2025-10-25T05:01:32.425363",
+      "input": "sestu?",
+      "response": "Processing your request... (Message #12 in our eternal conversation)"
+    },
+    "timestamp": "2025-10-25T05:01:32.425363",
+    "access_count": 0
+  },
+  "pattern_3": {
+    "value": {
+      "timestamp": "2025-10-17T23:29:41.628869",
+      "input": "answer",
+      "response": "Processing your request... (Message #6 in our eternal conversation)"
+    },
+    "timestamp": "2025-10-17T23:29:41.628869",
+    "access_count": 0
+  }
+}
